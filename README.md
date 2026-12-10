@@ -1,4 +1,5 @@
-# group-masterminds
+# Consultant_Time_Tracker
+
 
 - `project/`
   - `apps/`
