@@ -1,4 +1,4 @@
-"# group-masterminds" 
+# group-masterminds
 
 project/
 │
